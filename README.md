@@ -6,6 +6,8 @@
 
 [Download the free options sample](https://historicaldata.net/file/us_options_sample_2022H2.zip) (250 MB) · [Field guide](https://historicaldata.net/midpoint-iv-vs-fitted-iv.html) · [Options coverage](https://historicaldata.net/options.html)
 
+**Using Optopsy?** [Import a SPY chain with Python](optopsy-spy/). Check all 8,392 rows and see where missing deltas overlap with unavailable quotes. Added after v1.0.0.
+
 ## Reproduce the comparison
 
 Download [spy_iv.py](spy_iv.py) and the ZIP above into the same folder. Run this command in that folder with Python 3.10 or newer. No packages, API key or extraction are required.
