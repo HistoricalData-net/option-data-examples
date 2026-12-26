@@ -2,7 +2,7 @@
 
 **How different are midpoint IV and fitted IV for the same SPY call?** On August 25, 2022, the median absolute difference was **0.0276 percentage points** for the 41 calls in the strike range below. Both fields were populated for all 41. Across the entire sample that day, only 26,901 of 32,418 contracts had both values.
 
-[Cite this release](CITATION.md) · [BibTeX](citation.bib) · [Version 1.0.0](https://github.com/HistoricalData-net/option-data-examples/releases/tag/v1.0.0)
+[Cite this release](CITATION.md) · [BibTeX](citation.bib) · [Version 1.0.0](https://github.com/HistoricalData-net/option-data-examples/releases/tag/v1.0.0) · [DOI 10.5281/zenodo.25645712](https://doi.org/10.5281/zenodo.25645712)
 
 [Download the free options sample](https://historicaldata.net/file/us_options_sample_2022H2.zip) (250 MB) · [Field guide](https://historicaldata.net/midpoint-iv-vs-fitted-iv.html) · [Options coverage](https://historicaldata.net/options.html)
 

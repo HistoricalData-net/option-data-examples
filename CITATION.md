@@ -1,6 +1,6 @@
 # Cite this release
 
-HistoricalData.net (2026). *Historical US options data in Python for a single SPY expiration* (version 1.0.0) [Computer software]. [GitHub release](https://github.com/HistoricalData-net/option-data-examples/releases/tag/v1.0.0).
+HistoricalData.net (2026). *Historical US options data in Python for a single SPY expiration* (version 1.0.0) [Computer software]. [GitHub release](https://github.com/HistoricalData-net/option-data-examples/releases/tag/v1.0.0). [DOI 10.5281/zenodo.25645712](https://doi.org/10.5281/zenodo.25645712).
 
 [Download BibTeX](citation.bib) · [Citation File Format](CITATION.cff) · [Versioned source](https://github.com/HistoricalData-net/option-data-examples/tree/v1.0.0)
 
@@ -12,6 +12,7 @@ HistoricalData.net (2026). *Historical US options data in Python for a single SP
   month = dec,
   howpublished = {GitHub software release},
   note = {Version 1.0.0},
+  doi = {10.5281/zenodo.25645712},
   url = {https://github.com/HistoricalData-net/option-data-examples/releases/tag/v1.0.0}
 }
 ```
